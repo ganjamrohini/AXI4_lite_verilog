@@ -8,7 +8,6 @@ Simulated in Vivado 2025.2 (xsim).
 - axil_slave.v, axil_master.v : design
 - tb.sv, tb_master.sv : testbenches and protocol checkers
 - fig1 to fig6 : waveforms and console output
-- Project report (.docx)
 
 ## Run
 Add the .v files as design sources and the .sv files as simulation
